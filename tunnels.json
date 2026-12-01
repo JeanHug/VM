@@ -1,7 +1,7 @@
 {
-  "primary": "https://measuring-mls-thing-chassis.trycloudflare.com",
-  "cloudflare": "https://measuring-mls-thing-chassis.trycloudflare.com",
-  "lhrLife": "https://5e94b45fc41453.app.lhr.life",
+  "primary": "https://822e3450ada781.app.lhr.life",
+  "cloudflare": "",
+  "lhrLife": "https://822e3450ada781.app.lhr.life",
   "status": "online",
-  "updated_at": "2026-11-30T19:40:40Z"
+  "updated_at": "2026-12-01T01:45:16Z"
 }
