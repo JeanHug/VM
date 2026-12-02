@@ -1,8 +1,8 @@
 {
   "name": "Ubuntu Linux Desktop",
-  "primary": "https://michigan-stack-production-specified.trycloudflare.com",
-  "cloudflare": "https://michigan-stack-production-specified.trycloudflare.com",
-  "lhrLife": "https://7b9ff467ab45cc.app.lhr.life",
+  "primary": "https://88f8f5d429afd0.app.lhr.life",
+  "cloudflare": "",
+  "lhrLife": "https://88f8f5d429afd0.app.lhr.life",
   "status": "online",
-  "updated_at": "2026-12-02T01:44:50Z"
+  "updated_at": "2026-12-02T07:44:02Z"
 }
